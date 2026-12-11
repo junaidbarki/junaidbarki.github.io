@@ -106,16 +106,18 @@ a{color:inherit}
       <h2>Smart Diet Advisor</h2>
       <span class="status">Live on Google Play (testing)</span>
     </div>
-    <p class="project-sub">Take a photo of your meal and the app shows you what's in it, from calories and macros to more than 20 micronutrients. I built the whole thing myself, from the Compose screens to the Ktor backend, the food recognition, and the part that works out each person's daily targets.</p>
+    <p class="project-sub">Take a photo of your meal and the app shows you what's in it, from calories and macros to more than 20 micronutrients. I built the whole thing myself, from the Compose screens to the Ktor backend, the food recognition, and the part that works out each person's daily targets. It also includes guided onboarding, Google and email sign-in, manual food search, and daily, weekly, monthly, and custom reports.</p>
     <div class="stack">
       <span class="chip">Kotlin</span>
       <span class="chip">Jetpack Compose</span>
       <span class="chip">Ktor</span>
       <span class="chip">Supabase</span>
+      <span class="chip">Koin</span>
       <span class="chip">PostgreSQL</span>
       <span class="chip">Google Gemini</span>
       <span class="chip">USDA FoodData Central</span>
-      <span class="chip">Auth</span>
+      <span class="chip">Firebase Crashlytics</span>
+      <span class="chip">Google and Email sign-in</span>
     </div>
   </div>
 
@@ -193,13 +195,15 @@ a{color:inherit}
       <h2>Cargo Management App</h2>
       <span class="status">Built for a cargo business</span>
     </div>
-    <p class="project-sub">A cargo management system I built for a cargo business, delivered as two apps from a single codebase: one for the business admin and one for customers. Customers get an instant quote, book a shipment, track it through to delivery, and chat with support. The admin manages every booking, updates its status, and replies to customers inside the app.</p>
+    <p class="project-sub">A cargo management system I built for a cargo business, delivered as two apps from a single codebase: one for the business admin and one for customers. Customers get an instant quote, book a shipment, track it through to delivery, and chat with support. The admin manages every booking, updates its status, and replies to customers inside the app. Customers can share their location in the in-app chat for the admin to view on Google Maps.</p>
     <div class="stack">
       <span class="chip">Kotlin</span>
       <span class="chip">Jetpack Compose</span>
       <span class="chip">Firebase Auth</span>
       <span class="chip">Cloud Firestore</span>
       <span class="chip">Navigation</span>
+      <span class="chip">Hilt</span>
+      <span class="chip">Google Maps</span>
       <span class="chip">Two product flavours</span>
     </div>
   </div>
@@ -278,10 +282,13 @@ a{color:inherit}
       <span class="chip">Jetpack Compose</span>
       <span class="chip">Firebase Auth</span>
       <span class="chip">Cloud Firestore</span>
+      <span class="chip">Hilt</span>
+      <span class="chip">CameraX</span>
       <span class="chip">MediaPipe Pose</span>
       <span class="chip">Cloudinary</span>
       <span class="chip">Coil</span>
       <span class="chip">Role-based access</span>
+      <span class="chip">Push Notifications (FCM)</span>
     </div>
   </div>
   <div class="gallery-wrap">
@@ -351,13 +358,16 @@ a{color:inherit}
       <h2>Services Marketplace App</h2>
       <span class="status">Built for an electrical services business</span>
     </div>
-    <p class="project-sub">A services marketplace for an electrical and solar services business, built as one app with three distinct roles: customer, admin, and dealer. Customers browse services, request custom quotations, and track orders. Admins handle quotation requests, appointments, and business settings. Dealers run their own storefront with products, orders, and commissions.</p>
+    <p class="project-sub">A services marketplace for an electrical and solar services business, built as one app with three distinct roles: customer, admin, and dealer. Customers browse services, request custom quotations, and track orders. Admins handle quotation requests, appointments, and business settings. Dealers run their own storefront with products and orders. Push notifications keep customers and dealers updated on quotation and order status through Firebase Cloud Messaging.</p>
     <div class="stack">
       <span class="chip">Kotlin</span>
       <span class="chip">Jetpack Compose</span>
       <span class="chip">Firebase Auth</span>
       <span class="chip">Cloud Firestore</span>
       <span class="chip">Navigation</span>
+      <span class="chip">Hilt</span>
+      <span class="chip">Retrofit</span>
+      <span class="chip">Push Notifications (FCM)</span>
       <span class="chip">Role-based access (3 roles)</span>
     </div>
   </div>
@@ -401,7 +411,7 @@ a{color:inherit}
     <div class="gallery" tabindex="0" aria-label="Dealer screenshots. Use the left and right arrow keys to move between them.">
       <div class="shot"><img src="es/d_dash.png" alt="Dealer dashboard with revenue overview and quick stats"></div>
       <div class="shot"><img src="es/d_products.png" alt="Dealer products management screen"></div>
-      <div class="shot"><img src="es/d_profile.png" alt="Dealer profile with business stats and commission rate"></div>
+      <div class="shot"><img src="es/d_profile.png" alt="Dealer profile with business stats"></div>
     </div>
   </div>
   <div class="wrap highlights">
@@ -420,7 +430,7 @@ a{color:inherit}
       <div class="hl">
         <div class="k">Dealer system</div>
         <h4>Dealers run their own shop</h4>
-        <p>Dealers manage their own products and orders on a commission-based dashboard, with approval gating before a new dealer goes live.</p>
+        <p>Dealers manage their own products and orders on their own dashboard, with approval gating before a new dealer goes live.</p>
       </div>
       <div class="hl">
         <div class="k">Services and orders</div>
@@ -448,7 +458,7 @@ a{color:inherit}
       <span class="chip">Jetpack Compose</span>
       <span class="chip">Android SDK</span>
       <span class="chip">Ktor</span>
-      <span class="chip">Supabase</span>
+      <span class="chip">Supabase</span>       <span class="chip">Koin</span>
       <span class="chip">Firebase</span>
       <span class="chip">Cloud Firestore</span>
       <span class="chip">PostgreSQL</span>
@@ -458,6 +468,12 @@ a{color:inherit}
       <span class="chip">Cloudinary</span>
       <span class="chip">Coil</span>
       <span class="chip">Git and GitHub</span>
+      <span class="chip">Koin</span>
+      <span class="chip">Hilt</span>
+      <span class="chip">Retrofit</span>
+      <span class="chip">FCM</span>
+      <span class="chip">CameraX</span>
+      <span class="chip">Google Maps</span>
       <span class="chip">Material Design</span>
     </div>
     <div class="cta">
